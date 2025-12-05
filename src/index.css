@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme{
+  --font-outfit: "Outfit", Arial;
+  --font-ubuntu: "Ubuntu Mono", Arial;
+}
+
+.page-transition-enter{
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.page-transition-enter-active{
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 500ms, transform 500ms
+}
+
+.page-transition-exit{
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.page-transition-exit-active{
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: opacity 500ms, transform 500ms
+}
